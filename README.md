@@ -1,29 +1,46 @@
 # Hospital BI Dashboard
 
-A professional reference architecture for hospital Business Intelligence using synthetic healthcare data.
+A reference project for designing hospital Business Intelligence with **synthetic healthcare data only**.
 
-## Goals
+## Intended Outcomes
 
-- Executive hospital overview
-- Operational monitoring
-- Clinical and financial KPIs
-- Trend analysis
-- Department performance
-- Data quality monitoring
+- Executive hospital overview.
+- Operational and service-line monitoring.
+- Clinical and financial KPI definitions.
+- Time-based trends and department comparisons.
+- Data-quality and reporting-governance concepts.
 
-## Architecture
+## Reference Architecture
 
-Source Systems → Staging → Data Warehouse → Semantic Model → BI Dashboard
+`Source Systems → Staging → Data Warehouse → Semantic Model → BI Dashboard`
 
-## Structure
+This is a target architecture, not a claim that every layer is already implemented.
 
-- `docs/` — architecture and KPI definitions
-- `sql/` — source and warehouse SQL
-- `data/` — synthetic datasets
-- `data-model/` — dimensional model
-- `kpi/` — KPI definitions
-- `dashboard/` — dashboard design and implementation
+## Current Repository Status
 
-## Important
+The repository is currently an early documentation scaffold. The committed structure contains:
 
-No real patient, hospital or production data is published.
+- `docs/` — architecture and project documentation.
+- `data-model/` — dimensional-model planning.
+- `kpi/` — KPI definition planning.
+
+SQL pipelines, datasets and dashboard implementation remain future work and should be added with their own validation and documentation.
+
+## Data and Privacy Rules
+
+- Use synthetic or public non-sensitive data only.
+- Never commit real patient, employee, hospital, customer or production records.
+- Do not include production connection strings, credentials or internal schema exports.
+- Clearly label illustrative metrics and synthetic datasets.
+
+## Planned Work
+
+1. Define the dimensional model and source-to-target mapping.
+2. Specify KPI formulas, ownership, grain and refresh expectations.
+3. Add reproducible synthetic sample data.
+4. Add SQL staging and warehouse examples.
+5. Design dashboard pages and validation checks.
+
+## Validation
+
+No production system is connected by this repository. Any future SQL or dashboard examples must be tested against synthetic data before being described as verified.
